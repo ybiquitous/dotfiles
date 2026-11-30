@@ -16,6 +16,10 @@
 
 - Use test doubles only for external boundaries (network, time, filesystem), or when a real object is impractical.
 
+## Code comments
+
+- Let the code express its behavior. Write comments only for information the code cannot express.
+
 ## Git
 
 - Do not push, unless the user asks.
