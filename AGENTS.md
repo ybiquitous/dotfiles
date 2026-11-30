@@ -28,7 +28,7 @@
 - Do not end a commit subject with a period.
 - Write a commit body only when it adds information. Use short sentences.
   - Start with the reason in 1 or 2 lines.
-  - Add a `Changes:` bullet list only when the diff needs explaining, and leave out anything obvious from the code.
+  - Add a `Changes:` bullet list only for several distinct changes, and leave out anything obvious from the code.
 - Wrap code identifiers in backticks, and use triple backticks for code blocks, in commit messages.
 
 ## GitHub
