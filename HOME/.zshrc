@@ -125,10 +125,6 @@ if [[ -f ~/.zsh/zsh-abbr/zsh-abbr.plugin.zsh ]]; then
   ABBR_SET_EXPANSION_CURSOR=1
   ABBR_LINE_CURSOR_MARKER='@'
   source ~/.zsh/zsh-abbr/zsh-abbr.plugin.zsh
-
-  # TODO: Remove after fix, ref: https://github.com/olets/zsh-abbr/issues/210
-  autoload -Uz _abbr
-  compdef _abbr abbr
 fi
 
 # zsh-autosuggestions
