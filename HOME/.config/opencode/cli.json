@@ -1,7 +1,12 @@
 {
   "$schema": "https://opencode.ai/v2/cli.json",
   "keybinds": {
-    "input.backspace": "backspace,shift+backspace,ctrl+h"
+    "input.backspace": "backspace,shift+backspace,ctrl+h",
+    // TODO: Remove this override once the ctrl+b default conflict is fixed. See https://github.com/anomalyco/opencode/issues/54620
+    "session.background": {
+      "key": "ctrl+b",
+      "fallthrough": true
+    }
   },
   "session": {
     "sidebar": "hide"
