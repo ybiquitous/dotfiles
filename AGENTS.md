@@ -23,9 +23,9 @@
 - Do not commit on the default branch unless the user asks. Otherwise, create a branch first.
 - Do not rewrite history that is already pushed.
 - Do not end a commit subject with a period.
-- Write the commit body like this:
-  - Why: 1 or 2 short lines on the reason or background.
-  - What: bullet list. Skip anything obvious from the code.
+- Write a commit body only when it adds information.
+  - Start with the reason in 1 or 2 short lines.
+  - Add a `Changes:` bullet list only when the diff needs explaining, and leave out anything obvious from the code.
 - Prefer short sentences in a commit message body.
 - Wrap code identifiers in backticks in commit messages.
 - Wrap code blocks in commit messages with triple backticks.
