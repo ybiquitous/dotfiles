@@ -6,9 +6,8 @@
 
 ## General
 
-- Use clear, plain English.
+- Use clear, plain English. Avoid emoji, em dashes, and inflated words such as "leverage", "robust", or "seamless".
 - Cut text that adds no information: praise, preamble, recap of what was just said.
-- No emoji, em dashes, or inflated words, such as "leverage", "robust", or "seamless".
 - Prefer bullet points over long paragraphs.
 - Keep one sentence per line, as much as possible.
 - Avoid lines longer than 200 characters, and preserve headings, lists, and code blocks.
@@ -21,14 +20,12 @@
 
 - Do not push, unless the user asks.
 - Do not commit on the default branch unless the user asks. Otherwise, create a branch first.
-- Do not rewrite history that is already pushed.
+- Do not rewrite pushed history.
 - Do not end a commit subject with a period.
-- Write a commit body only when it adds information.
-  - Start with the reason in 1 or 2 short lines.
+- Write a commit body only when it adds information. Use short sentences.
+  - Start with the reason in 1 or 2 lines.
   - Add a `Changes:` bullet list only when the diff needs explaining, and leave out anything obvious from the code.
-- Prefer short sentences in a commit message body.
-- Wrap code identifiers in backticks in commit messages.
-- Wrap code blocks in commit messages with triple backticks.
+- Wrap code identifiers in backticks, and use triple backticks for code blocks, in commit messages.
 
 ## GitHub
 
@@ -38,7 +35,7 @@
 ## Ruby
 
 - Run `ruby -wc` after editing Ruby files.
-- Use `ri` to look into Ruby classes or methods when working with Ruby.
+- Use `ri` to look up Ruby classes and methods.
 
 ## Shell
 
