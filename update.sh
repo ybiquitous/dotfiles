@@ -5,6 +5,7 @@ readonly BASEDIR="${HOME}/dotfiles"
 
 "${BASEDIR}/update/brew.sh"
 "${BASEDIR}/update/apt.sh"
+"${BASEDIR}/update/zsh.sh"
 "${BASEDIR}/update/fnm.sh"
 "${BASEDIR}/update/npm.sh"
 "${BASEDIR}/update/rbenv.sh"
