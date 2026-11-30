@@ -1,6 +1,8 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
+readonly zsh_dir="${HOME}/.zsh"
+
 git_clone () {
   git clone --depth=1 --quiet --recurse-submodules "$@"
 }
@@ -32,7 +34,6 @@ fi
 
 echo
 echo '> Installing zsh plugins...'
-readonly zsh_dir="${HOME}/.zsh"
 mkdir -p "${zsh_dir}"
 
 install_plugin zsh-abbr https://github.com/olets/zsh-abbr.git
