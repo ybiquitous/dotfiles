@@ -3,6 +3,16 @@ export PATH="${HOME}/bin:${HOME}/.local/bin:/usr/local/bin:${PATH}"
 # Zsh settings
 zstyle ':completion:*' matcher-list 'm:{a-z}={A-Z}'
 
+# History
+HISTSIZE=10000
+SAVEHIST=10000
+setopt EXTENDED_HISTORY
+setopt HIST_FIND_NO_DUPS
+setopt HIST_IGNORE_ALL_DUPS
+setopt HIST_IGNORE_SPACE
+setopt HIST_REDUCE_BLANKS
+setopt SHARE_HISTORY
+
 # Homebrew - must run before `compinit` because `brew shellenv` sets PATH/FPATH etc.
 if [[ -z "${HOMEBREW_PREFIX}" && -x /opt/homebrew/bin/brew ]]; then
   source <(/opt/homebrew/bin/brew shellenv)
