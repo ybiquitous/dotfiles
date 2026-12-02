@@ -1,11 +1,20 @@
 inline_height = 10
 
+# Keep Ctrl-P suggestions relevant to the current project.
+workspaces = true
+filter_mode_shell_up_key_binding = "workspace"
+
+# Avoid storing credentials or cluttering search with routine commands.
+history_filter = [
+  "(?i)(password|token|secret|api_?key)=",
+  "--password",
+  "://[^/ ]+:[^@/ ]+@",
+  "^(cd|ls|pwd|exit|clear)$",
+]
+
 [stats]
 
 [keys]
-
-[sync]
-records = true
 
 [preview]
 
