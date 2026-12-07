@@ -33,6 +33,9 @@ vendor/bundle/ruby/
 
 # OpenCode
 opencode.json
+
+# RSpec
+.rspec-local
 EOF
 
 if [[ ! -f ${GITIGNORE_GLOBAL} ]]; then
