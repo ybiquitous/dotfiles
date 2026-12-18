@@ -36,6 +36,9 @@ opencode.json
 
 # RSpec
 .rspec-local
+
+# Git worktrees
+.git-worktrees/
 EOF
 
 if [[ ! -f ${GITIGNORE_GLOBAL} ]]; then
