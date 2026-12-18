@@ -93,9 +93,6 @@
 [blame]
 	coloring = highlightRecent
 
-[credential]
-	helper = osxkeychain
-
 [init]
 	defaultBranch = main
 
@@ -108,3 +105,14 @@
 
 [remote]
 	pushDefault = origin
+
+[credential]
+	helper = osxkeychain
+
+[credential "https://github.com"]
+	helper =
+	helper = !gh auth git-credential
+
+[credential "https://gist.github.com"]
+	helper =
+	helper = !gh auth git-credential
