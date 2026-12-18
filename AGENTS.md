@@ -42,6 +42,7 @@
   - Start with the reason in 1 or 2 lines.
   - Add a `Changes:` bullet list only for several distinct changes, and leave out anything obvious from the code.
 - Wrap code identifiers in backticks, and use triple backticks for code blocks, in commit messages.
+- Use `.git-worktrees/<task>` in the project root for Git worktrees, not beside the project.
 
 ## GitHub
 
@@ -62,4 +63,4 @@
 - Do not use `command`, including `command -v`.
 - Prefer Homebrew's Bash when installed.
 - Run `shellcheck` after editing shell files.
-- Use `./tmp` in the project root or `~/tmp` for temporary files instead of `/tmp` or the system temporary directory.
+- Use `tmp/` in the project root or `~/tmp` for temporary files instead of `/tmp` or the system temporary directory.
